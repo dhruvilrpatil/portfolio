@@ -34,7 +34,9 @@ npm run dev
 
 The original code in this repository is under the [MIT License](LICENSE).
 
-**The MIT License does not cover the third-party material below.** Each item keeps its own license.
+**The portrait and project images in `public/images/` are not covered by the MIT License.** Copyright (c) 2026 Dhruvil Patil. All rights reserved. Please do not reuse them without permission.
+
+**The MIT License also does not cover the third-party material below.** Each item keeps its own license.
 
 | Material | Where | License |
 | --- | --- | --- |
